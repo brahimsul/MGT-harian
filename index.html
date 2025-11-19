@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buku Harian Digital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Buku Harian Digital</h1>
+            <button id="tombol-tambah"><i class="fas fa-plus"></i> Tambah Catatan</button>
+        </header>
+
+        <main>
+            <div id="daftar-catatan">
+                <!-- Catatan akan ditampilkan di sini -->
+            </div>
+        </main>
+
+        <!-- Modal untuk Editor Catatan -->
+        <div id="modal-catatan" class="modal">
+            <div class="modal-content">
+                <span class="tutup-modal">&times;</span>
+                <h2>Tulis Catatan</h2>
+                <textarea id="isi-catatan" placeholder="Mulai menulis di sini..."></textarea>
+                <div class="tombol-modal">
+                    <button id="simpan-catatan">Simpan</button>
+                    <button id="batal-catatan">Batal</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
